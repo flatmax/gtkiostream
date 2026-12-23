@@ -256,11 +256,7 @@ public:
     \return true if running, false if stopped.
     */
     bool running() {
-#ifndef USE_GLIB_THREADS
-        return thread!=(int)NULL;
-#else
         return thread!=0;
-#endif
     }
 };
 
